@@ -21,7 +21,7 @@ BASE_DIR = Path(__file__).resolve().parent
 load_dotenv(BASE_DIR / ".env")
 
 st.set_page_config(
-    page_title="AI Customer Support Intelligence",
+    page_title="SupportAI: Customer Support Intelligence",
     page_icon="🎫",
     layout="wide"
 )
