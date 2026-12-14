@@ -26,7 +26,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🎫 AI Customer Support Intelligence")
+st.title("🎫 SupportAI: Customer Support Intelligence")
 st.write(
     "An AI-powered system for ticket classification, "
     "FAQ retrieval, and automated response generation."
