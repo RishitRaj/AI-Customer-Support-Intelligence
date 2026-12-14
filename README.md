@@ -1,4 +1,4 @@
-# 🎫 AI-Powered Customer Support Intelligence System
+# 🎫 SupportAI : AI-Powered Customer Support Intelligence System
 
 An AI-powered customer support system that combines **Machine Learning, Retrieval-Augmented Generation (RAG), and Generative AI** to automate customer support ticket analysis and response generation.
 
