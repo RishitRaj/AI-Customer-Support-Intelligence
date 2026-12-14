@@ -1,0 +1,10 @@
+
+streamlit
+numpy
+pandas
+scikit-learn
+joblib
+google-genai
+sentence-transformers
+faiss-cpu
+python-dotenv

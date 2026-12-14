@@ -1,0 +1,43 @@
+
+[
+    {
+        "category": "Refund request",
+        "question": "How long does a refund take?",
+        "answer": "Refunds are generally processed within 5 to 7 business days after approval."
+    },
+    {
+        "category": "Refund request",
+        "question": "What if my payment was deducted twice?",
+        "answer": "If a payment is deducted twice for one order, customers should contact billing support with their transaction reference. The duplicate charge will be investigated."
+    },
+    {
+        "category": "Cancellation request",
+        "question": "Can I cancel my order?",
+        "answer": "Orders can generally be cancelled before they are shipped. Once shipped, customers may need to follow the return process."
+    },
+    {
+        "category": "Billing inquiry",
+        "question": "Why is my payment showing as pending?",
+        "answer": "Payment status may take some time to update. Customers should check their bank transaction status and contact billing support if the issue persists."
+    },
+    {
+        "category": "Technical issue",
+        "question": "What should I do if I cannot log in?",
+        "answer": "Customers should verify their login credentials, reset their password if necessary, and check their internet connection. Persistent issues should be reported to technical support."
+    },
+    {
+        "category": "Product inquiry",
+        "question": "How can I check product availability?",
+        "answer": "Product availability can be checked on the product page. Customers can contact product support if the displayed availability appears incorrect."
+    },
+    {
+        "category": "Refund request",
+        "question": "How can I request a refund?",
+        "answer": "Customers can submit a refund request through the orders section. The request will be reviewed according to the company's refund policy."
+    },
+    {
+        "category": "Cancellation request",
+        "question": "Will I receive a refund after cancellation?",
+        "answer": "Eligible cancellations are refunded through the original payment method according to the company's refund processing timeline."
+    }
+]
