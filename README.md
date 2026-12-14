@@ -4,6 +4,8 @@ An AI-powered customer support system that combines **Machine Learning, Retrieva
 
 The application classifies customer queries into predefined categories, retrieves relevant information from a knowledge base, and generates contextual responses using Google's Gemini API.
 
+## Live Demo: https://ai-customer-support-intelligence.streamlit.app/
+
 ## 🚀 Project Overview
 
 Customer support teams often handle large volumes of repetitive queries. Manually categorizing tickets and finding relevant solutions can be time-consuming.
